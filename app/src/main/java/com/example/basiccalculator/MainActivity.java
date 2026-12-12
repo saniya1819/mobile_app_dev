@@ -70,7 +70,7 @@ public class MainActivity extends AppCompatActivity {
                     }
                     else {
                         Double div = n1 / n2;
-                        String c = String.valueOf(sub);
+                        String c = String.valueOf(div);
                         output.setText(c);
 
                         historyList.add(n1 + " / " + n2 + " = " + div);
@@ -84,7 +84,7 @@ public class MainActivity extends AppCompatActivity {
                     Double n1=Double.parseDouble(num1.getText().toString());
                     Double n2=Double.parseDouble(num2.getText().toString());
                     Double mul=n1*n2;
-                    String c=String.valueOf(sub);
+                    String c=String.valueOf(mul);
                     output.setText(c);
                     historyList.add(n1 + " * " + n2 + " = " + mul);
                 }
